@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descubra o Japão</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* Hero ocupa toda a tela */
+    .hero {
+      width: 100vw;  /* largura total da tela */
+      height: 100vh; /* altura total da tela */
+      background-image: url('japaocapa.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌸 Japão</div>
+    <div class="links">
+      <a href="#inicio">Início</a>
+      <a href="#atracoes">Atrações</a>
+      <a href="#culinaria">Culinária</a>
+      <a href="#cultura">Cultura</a>
+      <a href="#galeria">Galeria</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Início -->
+    <section id="inicio" class="tab-content hero">
+      <div class="hero-text">
+        <h1>Descubra o Japão</h1>
+        <p>Tradição milenar e modernidade em harmonia</p>
+      </div>
+    </section>
+
+    <!-- Atrações -->
+    <section id="atracoes" class="tab-content">
+      <h2>Atrações Imperdíveis</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="toquio.jpg" alt="Tóquio">
+          <h3>Tóquio</h3>
+          <p>Arranha-céus, tecnologia e templos históricos.</p>
+        </div>
+        <div class="card">
+          <img src="kyoto.jpg" alt="Kyoto">
+          <h3>Kyoto</h3>
+          <p>Tradição, templos dourados e portões vermelhos.</p>
+        </div>
+        <div class="card">
+          <img src="hiroshima.jpg" alt="Hiroshima">
+          <h3>Hiroshima</h3>
+          <p>História de paz e a ilha de Miyajima.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culinária -->
+    <section id="culinaria" class="tab-content dark">
+      <h2>Culinária Japonesa</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="sushi.jpg" alt="Sushi">
+          <h3>Sushi</h3>
+          <p>O prato mais famoso do Japão.</p>
+        </div>
+        <div class="card">
+          <img src="ramen.jpg" alt="Ramen">
+          <h3>Ramen</h3>
+          <p>Macarrão com caldo rico e saboroso.</p>
+        </div>
+        <div class="card">
+          <img src="wagyu.jpg" alt="Wagyu">
+          <h3>Wagyu</h3>
+          <p>A carne mais macia e saborosa do mundo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultura -->
+    <section id="cultura" class="tab-content">
+      <h2>Cultura Japonesa</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="hanami.jpg" alt="Festival">
+          <h3>Festivais</h3>
+          <p>Hanami, Tanabata e outras tradições únicas.</p>
+        </div>
+        <div class="card">
+          <img src="ikebana.jpg" alt="Ikebana">
+          <h3>Ikebana</h3>
+          <p>A arte japonesa dos arranjos florais.</p>
+        </div>
+        <div class="card">
+          <img src="cha.jpg" alt="Cerimônia do Chá">
+          <h3>Cerimônia do Chá</h3>
+          <p>Harmonia, respeito e simplicidade.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="tab-content gallery">
+      <h2>Galeria de Fotos</h2>
+      <div class="grid">
+        <img src="montefugi.jpg" alt="Monte Fuji">
+        <img src="templo.jpg" alt="Templo">
+        <img src="toquionoite.jpg" alt="Tóquio à noite">
+        <img src="cerejeiras.jpg" alt="Cerejeiras">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
